@@ -13,19 +13,3 @@ services:
       DATABASE_PATH: /data/database/yatzy.sqlite
     volumes:
       - ${DATA_DIR:-.}/data:/data
-
-  drizzle-gateway:
-    image: ghcr.io/drizzle-team/gateway:latest
-    container_name: yatzy-drizzle-gateway
-    hostname: yatzy-drizzle-gateway
-    restart: unless-stopped
-    ports:
-      - "${DRIZZLE_PORT:-4983}:4983"
-    environment:
-      MASTERPASS: ${DRIZZLE_GATEWAY_MASTERPASS}
-    volumes:
-      - ${DATA_DIR:-.}/data/database:/database
-      - ${DATA_DIR:-.}/data/drizzle_gateway:/app
-    labels:
-      - "nautical-backup.group=yatzy"
-      - "nautical-backup.override-source-dir=yatzy"
