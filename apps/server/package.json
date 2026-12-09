@@ -20,7 +20,7 @@
 	"dependencies": {
 		"@fastify/static": "11.0.0",
 		"@fastify/websocket": "11.3.8",
-		"@trpc/server": "11.36.3",
+		"@trpc/server": "11.36.5",
 		"better-sqlite3": "13.2.0",
 		"drizzle-orm": "0.45.4",
 		"fastify": "5.12.8",
