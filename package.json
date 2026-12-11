@@ -15,5 +15,5 @@
 		"@biomejs/biome": "2.6.10",
 		"concurrently": "10.1.0"
 	},
-	"packageManager": "pnpm@12.27.0"
+	"packageManager": "pnpm@12.28.0"
 }
