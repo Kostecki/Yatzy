@@ -20,8 +20,8 @@
 		"@tabler/icons-react": "3.56.0",
 		"@tanstack/react-query": "5.108.7",
 		"@tanstack/react-router": "1.171.0",
-		"@trpc/client": "11.36.8",
-		"@trpc/react-query": "11.36.8",
+		"@trpc/client": "11.36.9",
+		"@trpc/react-query": "11.36.9",
 		"canvas-confetti": "1.9.4",
 		"i18next": "27.2.11",
 		"react": "19.3.1",
@@ -32,7 +32,7 @@
 		"server": "workspace:*"
 	},
 	"devDependencies": {
-		"@trpc/server": "11.36.8",
+		"@trpc/server": "11.36.9",
 		"@types/canvas-confetti": "1.9.0",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
