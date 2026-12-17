@@ -201,8 +201,8 @@ importers:
         specifier: 11.3.8
         version: 11.3.8
       '@trpc/server':
-        specifier: 11.36.14
-        version: 11.36.14(fastify@5.12.9)(typescript@7.0.2)
+        specifier: 11.36.15
+        version: 11.36.15(fastify@5.12.9)(typescript@7.0.2)
       better-sqlite3:
         specifier: 13.2.0
         version: 13.2.0
@@ -268,11 +268,11 @@ importers:
         specifier: 1.171.0
         version: 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@trpc/client':
-        specifier: 11.36.14
-        version: 11.36.14(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)
+        specifier: 11.36.15
+        version: 11.36.15(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/react-query':
         specifier: 11.36.14
-        version: 11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.14(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
+        version: 11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.15(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
       canvas-confetti:
         specifier: 1.9.4
         version: 1.9.4
@@ -299,8 +299,8 @@ importers:
         version: link:../server
     devDependencies:
       '@trpc/server':
-        specifier: 11.36.14
-        version: 11.36.14(fastify@5.12.9)(typescript@7.0.2)
+        specifier: 11.36.15
+        version: 11.36.15(fastify@5.12.9)(typescript@7.0.2)
       '@types/canvas-confetti':
         specifier: 1.9.0
         version: 1.9.0
@@ -1846,10 +1846,10 @@ packages:
     resolution: {integrity: sha512-/67zpWDBLV+oYAEL682s1ktXL0HgqX76f6gaVGkGnVZlBbm1zd0v4Bz8MFF2GGhoX9rvfq3KSQHubFHwa6w6/Q==}
     engines: {node: '>=12'}
 
-  '@trpc/client@11.36.14':
-    resolution: {integrity: sha512-VCQ6Yp72Qq23TgpWEUgaWMl2Yn9+XUY5XOemvm9Bb3wG9JwSQiV00hbGS0SkoIol7GtE/ZOcZXIIwXbB7s5fxg==}
+  '@trpc/client@11.36.15':
+    resolution: {integrity: sha512-2vtexava9PsC7GM/G7QXjDeSFnOxTD+tzJ6oSPw96TKyoyatO6mkvRsvNkVWCvQwuTZt03CZUY1eDaokTga33A==}
     peerDependencies:
-      '@trpc/server': 11.36.14
+      '@trpc/server': 11.36.15
       typescript: '>=5.7.2'
 
   '@trpc/react-query@11.36.14':
@@ -1862,8 +1862,8 @@ packages:
       react: '>=18.2.0'
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.14':
-    resolution: {integrity: sha512-Q902FJrSXOtBwlUtymT0t5k0RzgZoub+VFdMrV8llJcp8skKUwWsiFwC9BTHryfKV+NaPzdtNl9hQs+gjetJfQ==}
+  '@trpc/server@11.36.15':
+    resolution: {integrity: sha512-DVkajQXJurSAmRZvMHje2FdHR31y90S9agENaDf3LTJDvQR5l9c2wVn/66mL/VTUnmWzw8yVVi93cyPr87q9rA==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -5275,20 +5275,20 @@ snapshots:
       magic-string: 0.30.21
       string.prototype.matchall: 4.0.12
 
-  '@trpc/client@11.36.14(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.15(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.14(fastify@5.12.9)(typescript@7.0.2)
+      '@trpc/server': 11.36.15(fastify@5.12.9)(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/react-query@11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.14(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
+  '@trpc/react-query@11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.15(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
     dependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
-      '@trpc/client': 11.36.14(@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)
-      '@trpc/server': 11.36.14(fastify@5.12.9)(typescript@7.0.2)
+      '@trpc/client': 11.36.15(@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2))(typescript@7.0.2)
+      '@trpc/server': 11.36.15(fastify@5.12.9)(typescript@7.0.2)
       react: 19.3.1
       typescript: 7.0.2
 
-  '@trpc/server@11.36.14(fastify@5.12.9)(typescript@7.0.2)':
+  '@trpc/server@11.36.15(fastify@5.12.9)(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
     optionalDependencies:
