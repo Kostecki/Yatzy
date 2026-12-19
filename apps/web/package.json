@@ -23,7 +23,7 @@
 		"@trpc/client": "11.36.15",
 		"@trpc/react-query": "11.36.15",
 		"canvas-confetti": "1.9.4",
-		"i18next": "27.2.12",
+		"i18next": "27.2.13",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
 		"react-i18next": "18.0.3",
@@ -38,7 +38,7 @@
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.1",
 		"typescript": "7.0.2",
-		"vite": "8.4.3",
+		"vite": "8.4.4",
 		"vite-plugin-pwa": "2.0.0",
 		"vitest": "5.1.2"
 	}
