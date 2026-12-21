@@ -18,10 +18,10 @@
 		"@mantine/core": "9.9.1",
 		"@mantine/hooks": "9.9.1",
 		"@tabler/icons-react": "3.59.0",
-		"@tanstack/react-query": "5.108.7",
+		"@tanstack/react-query": "5.108.8",
 		"@tanstack/react-router": "1.171.0",
-		"@trpc/client": "11.36.15",
-		"@trpc/react-query": "11.36.15",
+		"@trpc/client": "11.37.1",
+		"@trpc/react-query": "11.37.1",
 		"canvas-confetti": "1.9.4",
 		"i18next": "27.2.13",
 		"react": "19.3.1",
@@ -32,12 +32,12 @@
 		"server": "workspace:*"
 	},
 	"devDependencies": {
-		"@trpc/server": "11.36.15",
+		"@trpc/server": "11.37.1",
 		"@types/canvas-confetti": "1.9.0",
 		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.1",
-		"typescript": "7.0.2",
+		"typescript": "7.1.2",
 		"vite": "8.4.4",
 		"vite-plugin-pwa": "2.0.0",
 		"vitest": "5.1.2"
